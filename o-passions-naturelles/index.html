@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ô Passions Natur'Elles — Institut de beauté à Noisy-le-Grand</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f4f1ea;--ink:#23302a;--muted:#5f6b63;--accent:#5c7a63;--accent2:#c98b6b;--card:#fffdf8;--line:#e2ddd0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  a{color:inherit}
+  .w{max-width:1080px;margin:0 auto;padding:0 20px}
+  .demo{background:#18201c;color:#eee;font-size:12.5px;text-align:center;padding:8px 14px}
+  .demo b{color:#e7b89c}
+  header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:12px}
+  .logo{font-family:"Playfair Display",Georgia,serif;font-size:23px;white-space:nowrap}
+  .logo em{color:var(--accent)}
+  nav{display:flex;gap:22px;align-items:center;font-weight:500;font-size:15px}
+  nav a{text-decoration:none}
+  @media(max-width:720px){nav a:not(.btn){display:none}}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+
+  .hero{padding:40px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  @media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:16px}}
+  .tag{display:inline-block;background:#e3eadf;color:var(--accent);font-weight:600;font-size:13px;padding:6px 13px;border-radius:999px;margin-bottom:18px}
+  h1{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(38px,6vw,66px);line-height:1.06;text-wrap:balance}
+  h1 em{color:var(--accent2)}
+  .lead{font-size:19px;color:var(--muted);margin:20px 0 28px;max-width:520px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .leaf{aspect-ratio:1;max-width:330px;width:100%;justify-self:center;border-radius:60% 40% 55% 45%/50% 45% 55% 50%;
+        background:radial-gradient(circle at 35% 30%,#fff7ef 0 16%,transparent 17%),linear-gradient(150deg,#dfe8d9,#9fb59f 55%,#5c7a63);
+        display:flex;align-items:flex-end;justify-content:center;padding:34px}
+  .leaf div{background:rgba(255,253,248,.92);border-radius:16px;padding:14px 18px;text-align:center}
+  .leaf b{font-family:"Playfair Display",serif;font-size:32px;font-weight:500;display:block;line-height:1}
+  .leaf span{font-size:13px;color:var(--muted);font-weight:600}
+
+  section{padding:62px 0}
+  h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(30px,4vw,42px);margin-bottom:10px}
+  .sub{color:var(--muted);margin-bottom:32px;max-width:600px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+  .card h3{font-size:19px;margin:6px 0}
+  .card p{color:var(--muted);font-size:15px}
+  .card .k{font-family:"Playfair Display",serif;font-style:italic;color:var(--accent2);font-size:16px}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:820px){.split{grid-template-columns:1fr}}
+  .panel{border-radius:24px;padding:34px}
+  .panel.one{background:var(--accent);color:#fff}
+  .panel.two{background:var(--card);border:1px solid var(--line)}
+  .panel h3{font-family:"Playfair Display",serif;font-weight:500;font-size:28px;margin-bottom:12px}
+  .panel ul{list-style:none}
+  .panel li{padding:10px 0;border-top:1px solid rgba(127,127,127,.25)}
+  .panel li:first-child{border-top:0}
+
+  .team{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:640px){.team{grid-template-columns:1fr}}
+
+  .gift{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+  @media(max-width:700px){.gift{grid-template-columns:1fr}}
+  .bow{width:64px;height:64px;border-radius:16px;background:var(--accent2);position:relative}
+  .bow::before,.bow::after{content:"";position:absolute;background:var(--accent)}
+  .bow::before{left:28px;top:0;bottom:0;width:8px}.bow::after{top:28px;left:0;right:0;height:8px}
+
+  .infos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .info{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:4px}
+  .info b{font-size:17px}.info span{color:var(--muted)}
+
+  .final{background:var(--ink);color:#fff;border-radius:28px;padding:56px 28px;text-align:center}
+  .final h2{color:#fff}.final p{color:#cdd6cf;margin:6px auto 26px;max-width:480px}
+  .final .btn{background:var(--accent2);color:#fff}
+  footer{padding:32px 0 50px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+
+<div class="demo">Maquette proposée par <b>NAKLENG studio</b> — version de démonstration, non officielle, réalisée à partir d'informations publiques.</div>
+
+<div class="w">
+  <header>
+    <div class="logo">Ô Passions <em>Natur'Elles</em></div>
+    <nav>
+      <a href="#soins">Soins</a>
+      <a href="#infos">Infos</a>
+      <a class="btn" href="https://www.planity.com/o-passions-naturelles-institut-de-beaute-93160-noisy-le-grand" target="_blank" rel="noopener">Prendre RDV</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="tag">Noisy-le-Grand · Centre d'esthétique</span>
+      <h1>Prenez enfin du temps <em>pour vous.</em></h1>
+      <p class="lead">Soins visage, regard et ongles : plus de 10 ans d'expérience et une vraie expertise des technologies de soin, à deux pas de chez vous.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.planity.com/o-passions-naturelles-institut-de-beaute-93160-noisy-le-grand" target="_blank" rel="noopener">Réserver sur Planity</a>
+        <a class="btn ghost" href="#soins">Découvrir les soins</a>
+      </div>
+    </div>
+    <div class="leaf" aria-hidden="true"><div><b>5,0/5</b><span>135 avis sur Planity</span></div></div>
+  </div>
+</div>
+
+<section id="soins">
+  <div class="w">
+    <h2>Des soins pour souffler</h2>
+    <p class="sub">Une parenthèse de douceur, que vous veniez seule, entre amies ou en duo.</p>
+    <div class="cards">
+      <div class="card"><span class="k">Visage</span><h3>Massage japonais liftant</h3><p>Visage, cuir chevelu et bras : un massage qui détend les traits et redonne de l'éclat.</p></div>
+      <div class="card"><span class="k">Détente</span><h3>Head Spa & soins relaxants</h3><p>Massage du cuir chevelu, du dos et du visage pour une vraie pause, seule ou en duo.</p></div>
+      <div class="card"><span class="k">Silhouette</span><h3>Technologie LPG</h3><p>Des soins corps assistés par la technologie, pour prendre soin de votre silhouette.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="w split">
+    <div class="panel one">
+      <h3>Regard</h3>
+      <ul>
+        <li>Extensions de cils : cil à cil, mixte, volume russe</li>
+        <li>Réhaussement de cils Yumi Lashes</li>
+        <li>Conseils personnalisés</li>
+      </ul>
+    </div>
+    <div class="panel two">
+      <h3>Ongles</h3>
+      <ul>
+        <li>Extensions capsules gel</li>
+        <li>Gainage sur ongle naturel</li>
+        <li>Nail art sur demande</li>
+        <li>Remplissages et déposes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="w">
+    <h2>L'équipe ongles</h2>
+    <p class="sub">Envoyez votre inspiration nail art avant votre rendez-vous, par Instagram ou par email.</p>
+    <div class="team">
+      <div class="card"><span class="k">Prothésiste ongulaire</span><h3>Julia</h3><p>Capsules gel, gainage et nail art.</p></div>
+      <div class="card"><span class="k">Prothésiste ongulaire</span><h3>Maeva</h3><p>Capsules gel, gainage et nail art.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="w">
+    <div class="gift">
+      <div class="bow" aria-hidden="true"></div>
+      <div>
+        <h2 style="font-size:30px;margin:0">Offrez du bien-être pour Noël</h2>
+        <p class="sub" style="margin:6px 0 0">Head Spa, soins visage et moments en duo : nos soins existent en carte cadeau.</p>
+      </div>
+      <a class="btn" href="https://www.planity.com/o-passions-naturelles-institut-de-beaute-93160-noisy-le-grand" target="_blank" rel="noopener">Offrir</a>
+    </div>
+  </div>
+</section>
+
+<section id="infos" style="padding-top:0">
+  <div class="w">
+    <h2>Infos pratiques</h2>
+    <p class="sub">Sur rendez-vous, en ligne 24h/24 ou par téléphone.</p>
+    <div class="infos">
+      <div class="info"><b>Adresse</b><span>34 avenue Aristide Briand<br>93160 Noisy-le-Grand</span></div>
+      <div class="info"><b>Contact</b><span>01 45 92 86 13<br>opassionsnaturelles@gmail.com</span></div>
+      <div class="info"><b>Horaires</b><span>Fermé le mardi et le dimanche</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <div class="final">
+      <h2>Votre prochain moment pour vous</h2>
+      <p>Réservez en quelques clics, confirmation immédiate.</p>
+      <a class="btn" href="https://www.planity.com/o-passions-naturelles-institut-de-beaute-93160-noisy-le-grand" target="_blank" rel="noopener">Réserver sur Planity</a>
+    </div>
+  </div>
+</section>
+
+<div class="w">
+  <footer>
+    <span>Ô Passions Natur'Elles · Noisy-le-Grand · <a href="https://www.instagram.com/o_passions_naturelles/" target="_blank" rel="noopener">Instagram</a></span>
+    <span>Maquette NAKLENG studio · naklengstudio.com</span>
+  </footer>
+</div>
+
+<script src="../editeur.js?v=6" defer></script>
+</body>
+</html>
