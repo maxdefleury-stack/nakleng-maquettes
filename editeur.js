@@ -68,13 +68,7 @@
       </div>
     </div>
     <div class="nk-panel nk-end" hidden>
-      <h4>Votre site vous plaît ?</h4>
-      <p>On peut le mettre en ligne à votre nom, avec vos photos et votre adresse web.</p>
-      <div class="nk-btns">
-        <a class="nk-main" href="${CAL}" target="_blank" rel="noopener">Réserver 30 min</a>
-        <a class="nk-mail" href="#">M'envoyer mes changements</a>
-      </div>
-      <div class="nk-btns"><button type="button" class="nk-again">Continuer à modifier</button></div>
+      <div class="nk-btns"><a class="nk-main" href="${CAL}" target="_blank" rel="noopener">Prendre un rendez-vous</a></div>
     </div>`;
   document.body.appendChild(ui);
   const fab = ui.querySelector(".nk-fab"), panel = ui.querySelector(".nk-panel"), end = ui.querySelector(".nk-end");
@@ -94,7 +88,6 @@
     fab.hidden = on; panel.hidden = !on; end.hidden = true;
   }
   fab.onclick = () => edit(true);
-  ui.querySelector(".nk-again").onclick = () => edit(true);
   ui.querySelector(".nk-done").onclick = () => { edit(false); fab.hidden = true; end.hidden = false; save(); };
   nodes.forEach(n => {
     n.addEventListener("input", save);
@@ -109,13 +102,5 @@
     ac.value = toHex(original.accent); bg.value = toHex(original.bg);
     try { localStorage.removeItem(KEY); } catch (e) {}
     save();
-  };
-  ui.querySelector(".nk-mail").onclick = e => {
-    e.preventDefault();
-    const lines = Object.entries(saved.texts || {}).map(([i, t]) => `- « ${nodes[+i].dataset.nkOrig.trim()} » → « ${t.trim()} »`);
-    if (saved.accent) lines.push(`- Couleur principale : ${saved.accent}`);
-    if (saved.bg) lines.push(`- Couleur de fond : ${saved.bg}`);
-    const body = `Bonjour NAKLENG,\n\nVoici mes modifications sur la maquette (${location.href}) :\n\n${lines.join("\n") || "- (aucune pour l'instant)"}\n\nÀ bientôt`;
-    location.href = `mailto:${MAIL}?subject=${encodeURIComponent("Mes modifications sur ma maquette")}&body=${encodeURIComponent(body)}`;
   };
 })();
