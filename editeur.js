@@ -4,7 +4,7 @@
    <script src="../editeur.js" data-calendly="https://..." data-email="..." defer></script> */
 (function () {
   const me = document.currentScript;
-  const CAL = (me && me.dataset.calendly) || "mailto:naklengstudio@gmail.com?subject=" + encodeURIComponent("Prendre un rendez-vous");
+  const CAL = (me && me.dataset.calendly) || "https://calendly.com/defleurymaxime/diagnostic-de-votre-communication";
   const MAIL = (me && me.dataset.email) || "naklengstudio@gmail.com";
   const KEY = "nakleng-edit:" + location.pathname;
   const root = document.documentElement;
