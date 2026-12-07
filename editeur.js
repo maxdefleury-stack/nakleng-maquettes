@@ -49,6 +49,7 @@
   body.nk-on [data-nk-id]:focus{outline:2px solid #2c4bd6;background:rgba(44,75,214,.06)}
   body.nk-on a[data-nk-id]{pointer-events:auto}
   .nk-count{display:inline-block;min-width:20px;padding:1px 7px;border-radius:999px;background:#eef0ff;color:#2c4bd6;font-weight:700;font-size:12px;text-align:center}
+  .nk-ui [hidden]{display:none!important}
   @media print{.nk-ui{display:none}}`;
   document.head.appendChild(style);
 
